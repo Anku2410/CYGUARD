@@ -1,0 +1,28 @@
+{
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "roc_auc": 1.0,
+  "confusion_matrix": [
+    [
+      81,
+      0
+    ],
+    [
+      0,
+      78
+    ]
+  ],
+  "dataset": "text_demo.csv",
+  "rows_read": 760,
+  "warnings": [
+    "125 duplicate rows removed to avoid train/test leakage."
+  ],
+  "blank_rows_removed": 0,
+  "duplicates_removed": 125,
+  "conflicting_rows_removed": 0,
+  "n_train": 476,
+  "n_test": 159,
+  "note": "demo seed dataset; not a real-world benchmark"
+}

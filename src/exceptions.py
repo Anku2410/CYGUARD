@@ -1,0 +1,9 @@
+class CYGUARDError(Exception): pass
+class InvalidInputError(CYGUARDError): pass
+class InvalidURLError(CYGUARDError): pass
+class QRDecodeError(CYGUARDError): pass
+class UnsupportedFileTypeError(CYGUARDError): pass
+class ModelNotTrainedError(CYGUARDError): pass
+class DatasetMissingError(CYGUARDError): pass
+class DomainLookupError(CYGUARDError): pass
+class ConfigurationError(CYGUARDError): pass

@@ -1,0 +1,27 @@
+{
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "roc_auc": 1.0,
+  "confusion_matrix": [
+    [
+      102,
+      0
+    ],
+    [
+      0,
+      103
+    ]
+  ],
+  "dataset": "url_demo.csv",
+  "rows_read": 1000,
+  "warnings": [
+    "183 duplicate rows removed to avoid train/test leakage."
+  ],
+  "blank_rows_removed": 0,
+  "duplicates_removed": 183,
+  "conflicting_rows_removed": 0,
+  "n_train": 612,
+  "n_test": 205
+}

@@ -1,0 +1,18 @@
+{
+  "cais_weights": {
+    "url_risk": 0.3,
+    "text_risk": 0.2,
+    "mismatch": 0.2,
+    "cognitive_impact": 0.15,
+    "interaction_factor": 0.15
+  },
+  "fusion_weights": {
+    "cais": 0.7,
+    "domain_age_risk": 0.15,
+    "obfuscation_risk": 0.15
+  },
+  "thresholds": {
+    "safe_max": 29,
+    "suspicious_max": 59
+  }
+}

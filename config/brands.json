@@ -1,0 +1,159 @@
+{
+  "brands": [
+    {
+      "name": "SBI",
+      "aliases": [
+        "sbi",
+        "state bank of india",
+        "sbi bank"
+      ],
+      "legitimate_domains": [
+        "sbi.co.in",
+        "onlinesbi.sbi",
+        "onlinesbi.com"
+      ]
+    },
+    {
+      "name": "PayPal",
+      "aliases": [
+        "paypal"
+      ],
+      "legitimate_domains": [
+        "paypal.com"
+      ]
+    },
+    {
+      "name": "Amazon",
+      "aliases": [
+        "amazon",
+        "amzn"
+      ],
+      "legitimate_domains": [
+        "amazon.com",
+        "amazon.in"
+      ]
+    },
+    {
+      "name": "Google",
+      "aliases": [
+        "google",
+        "gmail"
+      ],
+      "legitimate_domains": [
+        "google.com",
+        "gmail.com",
+        "accounts.google.com"
+      ]
+    },
+    {
+      "name": "Microsoft",
+      "aliases": [
+        "microsoft",
+        "office 365",
+        "outlook",
+        "windows"
+      ],
+      "legitimate_domains": [
+        "microsoft.com",
+        "office.com",
+        "live.com",
+        "outlook.com"
+      ]
+    },
+    {
+      "name": "Apple",
+      "aliases": [
+        "apple",
+        "icloud",
+        "apple id"
+      ],
+      "legitimate_domains": [
+        "apple.com",
+        "icloud.com"
+      ]
+    },
+    {
+      "name": "Netflix",
+      "aliases": [
+        "netflix"
+      ],
+      "legitimate_domains": [
+        "netflix.com"
+      ]
+    },
+    {
+      "name": "Binance",
+      "aliases": [
+        "binance"
+      ],
+      "legitimate_domains": [
+        "binance.com"
+      ]
+    },
+    {
+      "name": "Chase",
+      "aliases": [
+        "chase",
+        "chase bank",
+        "jpmorgan chase"
+      ],
+      "legitimate_domains": [
+        "chase.com"
+      ]
+    },
+    {
+      "name": "HDFC Bank",
+      "aliases": [
+        "hdfc",
+        "hdfc bank"
+      ],
+      "legitimate_domains": [
+        "hdfcbank.com"
+      ]
+    },
+    {
+      "name": "ICICI Bank",
+      "aliases": [
+        "icici",
+        "icici bank"
+      ],
+      "legitimate_domains": [
+        "icicibank.com"
+      ]
+    }
+  ],
+  "ambiguous_aliases": [
+    "apple",
+    "windows",
+    "outlook",
+    "chase"
+  ],
+  "context_words": [
+    "account",
+    "id",
+    "login",
+    "log in",
+    "sign in",
+    "password",
+    "support",
+    "security",
+    "store",
+    "bank",
+    "email",
+    "mail",
+    "payment",
+    "order",
+    "subscription",
+    "verify",
+    "verification",
+    "suspended",
+    "locked",
+    "365",
+    "office",
+    "card",
+    "refund",
+    "wallet",
+    "service",
+    "team"
+  ]
+}
