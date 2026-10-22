@@ -361,7 +361,10 @@ def attribution_block(result) -> None:
                 xaxis=dict(zeroline=True, zerolinecolor="#F4F4F4", gridcolor="#D3DCE5", title="Push toward malicious"),
                 yaxis=dict(automargin=True),
             )
-            st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
+            try:
+                st.plotly_chart(fig, width="stretch", config={"displayModeBar": False})
+            except TypeError:
+                st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
 
 
 _NODE_STYLE = {
